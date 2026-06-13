@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="assets/hero-desktop.png" alt="Manga Mint Banner" width="100%" style="border-radius: 12px;" />
 
 <br/>
 <br/>
